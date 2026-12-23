@@ -25,8 +25,11 @@ turns are put end to end. No wrap of this scroll was traced, no seed was set and
 - **Check a trace, a cutter or a stitcher.** `python locate.py turns my_segment --csv numbers.csv` writes a winding number for
   every node. It has a fraction and runs on over the seam between two turns (43.98, 44.00, 44.02), so two pieces of one sheet
   fit together and two sheets on top of each other differ by one. The table also has the distance to that turn and to the next
-  one. Neighbouring turns are 127 um apart (median), a published wrap lies 22 um from the turn it is on. A node is safe when its
-  turn is within about 45 um and the next one at least twice as far, that is 85 % of w046. For the rest look at the scan.
+  one. Neighbouring turns are 127 um apart (median), and over all 37 published wraps a node lies 22 um (median) from the turn it is
+  on. A node is safe when its turn is within about 45 um and the next one at least twice as far. That is 83 % of all nodes, from
+  64 % in w035 to 94 % in w023. For the rest look at the scan.
+- **Look up a published wrap.** `published_wraps.csv` lists the turns each of the 37 published wraps lies on, how many sheets it
+  is from the next wrap, and the gap between the two meshes, which is measured without these numbers.
 - **Ask for more.** If you need a turn as a finer mesh or as a flattened surface volume, open an issue with its number and I
   will add it.
 
@@ -59,7 +62,8 @@ along another one ([villa #3076](https://github.com/ScrollPrize/villa/issues/307
 A second place like it: w041 and w042 lie on one sheet over more than half of their surface.
 
 One open question: between w033 and w037 the published wraps count two sheets more than this unrolling does. On plane 5,000 the
-scan shows one sheet for every line here, but if you want to find a mistake, look there first.
+scan shows one sheet for every line here, but w034 and w035 lie 91 um apart (median) where these numbers call 65 % of them one
+sheet. If you want to find a mistake, look there first.
 
 ## Next to the 37 published wraps
 
@@ -133,6 +137,7 @@ ink about 4. The code follows under MIT in January.
 | `pictures/` | every turn as one picture, papyrus with the ink over it, 37 um a pixel |
 | `ink/` | the ink map alone, same size. Row r, column c of the mesh is pixel (4c, 4r) in both |
 | `turns.csv` | area, height and the published wraps on every turn |
+| `published_wraps.csv` | the 37 published wraps: turns, winding numbers from and to, distance to the turn, sheets and gap to the next wrap |
 | `locate.py`, `centre.csv` | which turns a point or a segment lies on, the centre line of the scroll it uses for the winding number |
 | `get_wraps.py`, `compare_wraps.py` | the comparison above |
 
