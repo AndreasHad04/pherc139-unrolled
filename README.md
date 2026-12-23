@@ -34,7 +34,7 @@ Several people found that the published wraps repeat a sheet at w045 and w046 an
 [#3060](https://github.com/ScrollPrize/villa/issues/3060), mrluker in
 [#3076](https://github.com/ScrollPrize/villa/issues/3076). andreaenea0, Interleaf and rotem4997 traced or read parts of it.
 
-Here it comes out by itself. w045 and w046 lie on the same two turns, 42 and 43, and w047 lies on 44 and 45. The sheet in
+Here it comes out by itself. w045 and w046 lie mostly on the same two turns, 42 and 43, and w047 on 44 and 45. The sheet in
 between is the end of turn 43 and the start of turn 44, and it is there from the first plane to the last. Turn 44 has 116.0 cm2.
 At the heights the published wraps reach it has 51.4 cm2, and 33.8 cm2 of that have no published wrap.
 
