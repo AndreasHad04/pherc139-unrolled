@@ -14,11 +14,13 @@ the papyrus and the ink are the data of this release, only the light, the colour
 public Studio ink model.*
 
 PHerc. 139 is a carbonised scroll that is still rolled up. This repository has all of it as flat meshes, turn by turn:
-9,564 cm2 of papyrus over the whole height of the scroll (17.9 cm, planes 1,405 to 20,512 of the 9.362 um scan), 6.7 m when the
-turns are put end to end. No wrap of this scroll was traced, no seed was set and no point was marked by hand.
+9,564 cm2 of papyrus over the whole height of the scroll (17.9 cm, planes 1,405 to 20,512 of the 9.362 um scan), a strip of
+8.25 m from the outermost turn to the core. No wrap of this scroll was traced, no seed was set and no point was marked by hand.
 
 ## What you can do with it
 
+- **Roll it open yourself.** On [this page](https://andreashad04.github.io/pherc139/unroll/) a slider opens the closed scroll, turn by
+  turn. Look at it from any side, click the open part and go from there to the letters.
 - **Look around.** The [page](https://andreashad04.github.io/pherc139/) goes from the whole strip down to single letters. Turn
   the ink on and off, see in blue what the published wraps cover, click a letter to get its place in the scan and a link to
   that exact view, or type a scan coordinate and land on the sheet there.
