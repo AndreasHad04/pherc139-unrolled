@@ -2,6 +2,12 @@
 
 **[Open the scroll in your browser](https://andreashad04.github.io/pherc139/)** (nothing to install, works on a phone)
 
+https://github.com/user-attachments/assets/512e24aa-cf92-4873-94b2-47a341432c61
+
+*From the closed scroll to the text in 66 seconds. Watch it in [full quality](https://andreashad04.github.io/pherc139/film/) or
+download it [in 4K](https://github.com/AndreasHad04/pherc139-unrolled/releases/download/v1.0/pherc139_film_4k.mp4). The scroll,
+the papyrus and the ink are the data of this release, only the light, the colours and the table are added.*
+
 [![Six neighbouring turns, 59 cm of papyrus](figures/turns_62_to_57.jpg)](https://andreashad04.github.io/pherc139/)
 
 *Six of the 108 turns side by side: 59 cm of papyrus over the full height of the scroll. The dark strokes are the output of the
