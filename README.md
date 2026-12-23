@@ -106,7 +106,8 @@ ink about 4. The code follows under MIT in January.
   voxel above the Otsu level of the scan). About 540 cm2 were cut out as stretched or too small. The first three turns are small pieces, and the
   outer turns have wide gaps.
 - **Ink.** The ink is what a model sees. It is not a reading, it also marks some fibres and cracks, and no papyrologist has
-  looked at it.
+  looked at it. Labelled pieces of this scroll were part of the training of the Studio model, so it does better here than on a
+  scroll it never saw.
 - **Numbers.** Turn 1 is the innermost turn, turn 108 the outermost. They are not the numbers of the published wraps.
   `turns.csv` lists which wraps lie on which turn.
 
