@@ -43,6 +43,14 @@ At the heights the published wraps reach it has 51.4 cm2, and 33.8 cm2 of that h
 *Plane 5,200. The published wraps w045 and w046 run on one sheet, the next sheet has no wrap, then comes w047. The turns of this
 release go through every sheet once.*
 
+ElaiWK found, and milkem223 checked, three places where the trace of w045 and w046 leaves its sheet, crosses a gap and goes on
+along another one ([villa #3076](https://github.com/ScrollPrize/villa/issues/3076)). In all three it goes from turn 42 to turn
+43, the next sheet outwards. Both sheets run on without a break:
+
+![Three places where the published trace changes sheet](figures/w046_changes_sheet.jpg)
+
+*Sections along the published trace of w046 (red), turn 42 laid flat. A and B are the points from the issue.*
+
 A second place like it: w041 and w042 lie on one sheet over more than half of their surface.
 
 One open question: between w033 and w037 the published wraps count two sheets more than this unrolling does. On plane 5,000 the
