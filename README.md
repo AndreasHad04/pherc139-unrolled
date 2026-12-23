@@ -22,6 +22,11 @@ turns are put end to end. No wrap of this scroll was traced, no seed was set and
   `https://github.com/AndreasHad04/pherc139-unrolled/tree/main/turns/PHerc0139_t044` as the link of the sheet.
 - **Find out where your own segment lies.** `python locate.py turns my_segment` lists the turns it lies on, so you see if it
   changes sheet on the way. `python locate.py turns 5200 3000 2600` does the same for one point.
+- **Check a trace, a cutter or a stitcher.** `python locate.py turns my_segment --csv numbers.csv` writes a winding number for
+  every node. It has a fraction and runs on over the seam between two turns (43.98, 44.00, 44.02), so two pieces of one sheet
+  fit together and two sheets on top of each other differ by one. The table also has the distance to that turn and to the next
+  one. Neighbouring turns are 127 um apart (median), a published wrap lies 22 um from the turn it is on. A node is safe when its
+  turn is within about 45 um and the next one at least twice as far, that is 85 % of w046. For the rest look at the scan.
 - **Ask for more.** If you need a turn as a finer mesh or as a flattened surface volume, open an issue with its number and I
   will add it.
 
@@ -128,7 +133,7 @@ ink about 4. The code follows under MIT in January.
 | `pictures/` | every turn as one picture, papyrus with the ink over it, 37 um a pixel |
 | `ink/` | the ink map alone, same size. Row r, column c of the mesh is pixel (4c, 4r) in both |
 | `turns.csv` | area, height and the published wraps on every turn |
-| `locate.py` | which turns a point or a segment lies on |
+| `locate.py`, `centre.csv` | which turns a point or a segment lies on, the centre line of the scroll it uses for the winding number |
 | `get_wraps.py`, `compare_wraps.py` | the comparison above |
 
 Straight interpolation between the nodes stays within 0.6 voxels of the full mesh for 95 % of the surface.
