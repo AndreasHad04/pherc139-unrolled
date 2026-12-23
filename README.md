@@ -2,7 +2,7 @@
 
 **[Open the scroll in your browser](https://andreashad04.github.io/pherc139/)** (nothing to install, works on a phone)
 
-https://github.com/user-attachments/assets/512e24aa-cf92-4873-94b2-47a341432c61
+https://github.com/user-attachments/assets/e1001d80-6dc7-4250-9b6b-047388606ccc
 
 *From the closed scroll to the text in 66 seconds. Watch it in [full quality](https://andreashad04.github.io/pherc139/film/) or
 download it [in 4K](https://github.com/AndreasHad04/pherc139-unrolled/releases/download/v1.0/pherc139_film_4k.mp4). The scroll,
