@@ -1,0 +1,131 @@
+# PHerc. 139 unrolled: all 108 turns, with ink
+
+**[Open the scroll in your browser](https://andreashad04.github.io/pherc139/)** (nothing to install, works on a phone)
+
+[![Six neighbouring turns, 59 cm of papyrus](figures/turns_62_to_57.jpg)](https://andreashad04.github.io/pherc139/)
+
+*Six of the 108 turns side by side: 59 cm of papyrus over the full height of the scroll. The dark strokes are the output of the
+public Studio ink model.*
+
+PHerc. 139 is a carbonised scroll that is still rolled up. This repository has all of it as flat meshes, turn by turn:
+9,564 cm2 of papyrus over the whole height of the scroll (17.9 cm, planes 1,405 to 20,512 of the 9.362 um scan), 6.7 m when the
+turns are put end to end. No wrap of this scroll was traced, no seed was set and no point was marked by hand.
+
+## What you can do with it
+
+- **Look around.** The [page](https://andreashad04.github.io/pherc139/) goes from the whole strip down to single letters. Turn
+  the ink on and off, see in blue what the published wraps cover, click a letter to get its place in the scan and a link to
+  that exact view, or type a scan coordinate and land on the sheet there.
+- **Open a turn in VC3D**, or in any tool that takes a published segment. Every folder in `turns/` is a plain tifxyz on volume
+  20250728140407.
+- **Run your own ink model on it.** In InkTab, for example, paste
+  `https://github.com/AndreasHad04/pherc139-unrolled/tree/main/turns/PHerc0139_t044` as the link of the sheet.
+- **Find out where your own segment lies.** `python locate.py turns my_segment` lists the turns it lies on, so you see if it
+  changes sheet on the way. `python locate.py turns 5200 3000 2600` does the same for one point.
+- **Ask for more.** If you need a turn as a finer mesh or as a flattened surface volume, open an issue with its number and I
+  will add it.
+
+The meshes alone are in the [release](https://github.com/AndreasHad04/pherc139-unrolled/releases/latest) as one zip.
+
+## The sheet before w047
+
+Several people found that the published wraps repeat a sheet at w045 and w046 and leave out the real one before w047: nerln in
+[villa #1547](https://github.com/ScrollPrize/villa/issues/1547), EconLearn in
+[#3060](https://github.com/ScrollPrize/villa/issues/3060), mrluker in
+[#3076](https://github.com/ScrollPrize/villa/issues/3076). andreaenea0, Interleaf and rotem4997 traced or read parts of it.
+
+Here it comes out by itself. w045 and w046 lie on the same two turns, 42 and 43, and w047 lies on 44 and 45. The sheet in
+between is the end of turn 43 and the start of turn 44, and it is there from the first plane to the last. Turn 44 has 116.0 cm2.
+At the heights the published wraps reach it has 51.4 cm2, and 33.8 cm2 of that have no published wrap.
+
+![Cross section at the missing sheet](figures/sheet_before_w047.jpg)
+
+*Plane 5,200. The published wraps w045 and w046 run on one sheet, the next sheet has no wrap, then comes w047. The turns of this
+release go through every sheet once.*
+
+A second place like it: w041 and w042 lie on one sheet over more than half of their surface.
+
+One open question: between w033 and w037 the published wraps count two sheets more than this unrolling does. On plane 5,000 the
+scan shows one sheet for every line here, but if you want to find a mistake, look there first.
+
+## Next to the 37 published wraps
+
+The same planes, the same measures, both sets filled in to the same grid.
+
+| | this unrolling | published wraps w023 to w059 |
+|---|---|---|
+| surface that repeats another sheet of its own set (within 28 um) | 1.0 % | 18.5 % |
+| surface within 19 um of papyrus | 93.8 % | 88.6 % |
+| surface exactly on papyrus | 74.6 % | 62.6 % |
+| papyrus of the scroll that has a sheet within 75 um | 75.6 % (81.1 % with the second layers) | 10.4 % |
+| area in the planes of the published wraps | 3,594 cm2 | 1,535 cm2 |
+| area in all | 9,564 cm2 | 1,535 cm2 |
+
+The wraps were made by hand for a part of the scroll, so the area rows only say how much more there is now. The first row and the
+area rows can be repeated from the meshes alone:
+
+```
+pip install numpy scipy tifffile opencv-python
+python get_wraps.py wraps
+python compare_wraps.py turns wraps out.json
+```
+
+![Cross section of the whole scroll](figures/cross_section.jpg)
+
+*Plane 8,000: the scan, and the same plane with all turns, one colour a turn.*
+
+## How it works
+
+1. **Winding phase.** The public winding surface model v3 runs on the whole masked scan in 192 voxel tiles every 96 voxels. In
+   every tile its phase is a whole number on each sheet, but each tile starts counting anywhere.
+2. **One number for every sheet.** Every tile gets one unknown whole number for each block of 32 voxels. Wherever two blocks of
+   a tile or two overlapping tiles meet, they vote for the step between them. All steps of the whole scroll are solved
+   together: robust least squares for the start, then minimum cuts over the whole graph that move sets of blocks by one until no
+   move lowers the weight of the broken votes. At the end 98.4 % of the votes hold. The phase plus this number is one field
+   over the scroll that grows by one from turn to turn.
+3. **Sheets as level sets.** The sheets are the places where the field passes a whole number. No surface is grown, so no surface
+   can drift onto its neighbour. The points get a second solve of the same kind with links along and across the sheets. Its one
+   rule comes from the papyrus: going outward the number may skip where sheets are pressed together, it may never fall back.
+4. **Laying flat.** The points of one turn are linked to their neighbours on the same layer and laid into the plane as rigidly as
+   possible, links that do not fit lose their weight. Where two layers carry one number (folds, crushed places) the smaller one
+   goes into `second_layers`. Every place that is stretched more than 1.5 times, which is what a step onto the next sheet looks
+   like, is cut out. Those cuts are the thin gaps in the pictures.
+5. **Ink.** The Studio model as released (512 px windows at half overlap, Hann blend) reads the 31 layers around every turn once.
+
+What goes in besides the scan: the winding model, the ink model and the centre line of the scroll that the Vesuvius Challenge
+publishes. On one 96 GB card the winding model takes about 8 hours for the whole scroll, numbers and flat sheets about 2 and the
+ink about 4. The code follows under MIT in January.
+
+## How far to trust it
+
+- **Sheet numbers.** Nobody has annotated this scroll by hand, but Paris 4 has such annotations. The same steps on nearly all of
+  Paris 4, checked against the hand annotations of the organisers' spiral dataset, put 96.3 % of the points marked as one sheet
+  on one number and get 94.8 % of the counted steps between sheets right. So expect a turn to change sheet in places, most of
+  all where sheets are crushed together.
+- **What is missing.** About a quarter of the papyrus is on none of the turns (measured on 12 planes, papyrus is every
+  voxel above the Otsu level of the scan). About 540 cm2 were cut out as stretched or too small. The first three turns are small pieces, and the
+  outer turns have wide gaps.
+- **Ink.** The ink is what a model sees. It is not a reading, it also marks some fibres and cracks, and no papyrologist has
+  looked at it.
+- **Numbers.** Turn 1 is the innermost turn, turn 108 the outermost. They are not the numbers of the published wraps.
+  `turns.csv` lists which wraps lie on which turn.
+
+## Files
+
+| path | content |
+|---|---|
+| `turns/PHerc0139_t001` to `t108` | one tifxyz a turn, a node every 16 voxels, coordinates in the 9.362 um volume 20250728140407 |
+| `second_layers/` | 153 smaller pieces (745 cm2) where a second layer carries the number of a turn |
+| `pictures/` | every turn as one picture, papyrus with the ink over it, 37 um a pixel |
+| `ink/` | the ink map alone, same size. Row r, column c of the mesh is pixel (4c, 4r) in both |
+| `turns.csv` | area, height and the published wraps on every turn |
+| `locate.py` | which turns a point or a segment lies on |
+| `get_wraps.py`, `compare_wraps.py` | the comparison above |
+
+Straight interpolation between the nodes stays within 0.6 voxels of the full mesh for 95 % of the surface.
+
+## Licence and credits
+
+Scripts: MIT. Meshes, ink maps and pictures: CC BY-NC 4.0, because they come from the scans of the Vesuvius Challenge.
+Scan, centre line and published wraps: Vesuvius Challenge and EduceLab. Winding surface model v3: Sean Johnson and the Vesuvius
+Challenge team. Studio ink model: Priyank Aranke. The page uses OpenSeadragon.
