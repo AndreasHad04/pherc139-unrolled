@@ -1,4 +1,8 @@
-# PHerc. 139 unrolled: all 108 turns, with ink
+# PHerc. 139: a first automatic unrolling, 108 turns with ink
+
+**This is a first pass, not a finished scroll.** About a quarter of the papyrus is on none of the turns, and in places a turn jumps
+onto the neighbouring sheet, most of all where sheets are pressed together. [How far to trust it](#how-far-to-trust-it) has the
+numbers and the jumps we know of. Look at the spot in the scan before you build on it.
 
 **[Open the scroll in your browser](https://andreashad04.github.io/pherc139/)** (nothing to install, works on a phone)
 
@@ -13,8 +17,8 @@ the papyrus and the ink are the data of this release, only the light, the colour
 *Six of the 108 turns side by side: 59 cm of papyrus over the full height of the scroll. The dark strokes are the output of the
 public Studio ink model.*
 
-PHerc. 139 is a carbonised scroll that is still rolled up. This repository has all of it as flat meshes, turn by turn:
-9,564 cm2 of papyrus over the whole height of the scroll (17.9 cm, planes 1,405 to 20,512 of the 9.362 um scan), a strip of
+PHerc. 139 is a carbonised scroll that is still rolled up. This repository has about three quarters of its papyrus as flat meshes,
+turn by turn: 9,564 cm2 over the whole height of the scroll (17.9 cm, planes 1,405 to 20,512 of the 9.362 um scan), a strip of
 8.25 m from the outermost turn to the core. No wrap of this scroll was traced, no seed was set and no point was marked by hand.
 
 ## What you can do with it
@@ -127,6 +131,11 @@ ink about 4. The code follows under MIT in January.
   Paris 4, checked against the hand annotations of the organisers' spiral dataset, put 96.3 % of the points marked as one sheet
   on one number and get 94.8 % of the counted steps between sheets right. So expect a turn to change sheet in places, most of
   all where sheets are crushed together.
+- **Jumps we know of.** Rotem Ash looked at turns 33 and 34 and found places where one number changes sheet. We followed the sheets
+  through the scan there. Around z y x 5374 3491 4331 and 6088 3865 1891 turn 33 and a second layer of the same number trade places.
+  Around 5426 3199 4295 and 4138 3473 1967 a loose sheet carries number 34 on one side and 33 on the other. Around 4099 3449 1934
+  turn 34 crosses a gap. Nobody has gone through the other turns like this yet, so there are more. If you find one, open an issue
+  with the place. The next version mends them and marks doubtful spots.
 - **What is missing.** About a quarter of the papyrus is on none of the turns (measured on 12 planes, papyrus is every
   voxel above the Otsu level of the scan). About 540 cm2 were cut out as stretched or too small. The first three turns are small pieces, and the
   outer turns have wide gaps.
