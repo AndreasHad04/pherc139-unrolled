@@ -160,6 +160,13 @@ ink about 4. The code follows under MIT in January.
 
 Straight interpolation between the nodes stays within 0.6 voxels of the full mesh for 95 % of the surface.
 
+## Changes
+
+- **24 December 2026.** On turn 1, turn 87 and turns 89 to 108 the pictures, the ink maps and the strip in the browser lay beside
+  their meshes, by 1 mm to 2 cm, so a click there gave the wrong place in the scan. The meshes were right and are unchanged. If you
+  took a picture or an ink map of one of these turns before, please take it again. Every picture has now been compared with the
+  scan read at the nodes of its mesh, and all 108 fit.
+
 ## Licence and credits
 
 Scripts: MIT. Meshes, ink maps and pictures: CC BY-NC 4.0, because they come from the scans of the Vesuvius Challenge.
