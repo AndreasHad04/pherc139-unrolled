@@ -135,7 +135,13 @@ ink about 4. The code follows under MIT in January.
   through the scan there. Around z y x 5374 3491 4331 and 6088 3865 1891 turn 33 and a second layer of the same number trade places.
   Around 5426 3199 4295 and 4138 3473 1967 a loose sheet carries number 34 on one side and 33 on the other. Around 4099 3449 1934
   turn 34 crosses a gap. Nobody has gone through the other turns like this yet, so there are more. If you find one, open an issue
-  with the place. The next version mends them and marks doubtful spots.
+  with the place. The next version mends them.
+- **Doubtful places.** `doubtful/` has a mask for every turn on the grid of its mesh (255 doubtful, 90 papyrus, 0 nothing), the page
+  shows them in orange. A place is marked when over a fifth of the short walks that follow the papyrus through the scan there end on
+  a sheet with another number, or when the numbers of the sheets around it contradict it. That is 21 % of the area. Along the
+  published wraps 12 jumps can be checked, the marks find 10 of them. Most marked places are right all the same, they are the ones to
+  look at first. For labelling letters turns 24, 40 and 56 are a good start: rows of writing in the upper half and few marks
+  (8, 15 and 12 % of the turn). `doubtful.csv` has the share for every turn.
 - **What is missing.** About a quarter of the papyrus is on none of the turns (measured on 12 planes, papyrus is every
   voxel above the Otsu level of the scan). About 540 cm2 were cut out as stretched or too small. The first three turns are small pieces, and the
   outer turns have wide gaps.
@@ -154,6 +160,7 @@ ink about 4. The code follows under MIT in January.
 | `pictures/` | every turn as one picture, papyrus with the ink over it, 37 um a pixel |
 | `ink/` | the ink map alone, same size. Row r, column c of the mesh is pixel (4c, 4r) in both |
 | `turns.csv` | area, height and the published wraps on every turn |
+| `doubtful/`, `doubtful.csv` | where a turn may sit on the wrong sheet, a mask a turn and its share |
 | `published_wraps.csv` | the 37 published wraps: turns, winding numbers from and to, distance to the turn, sheets and gap to the next wrap |
 | `locate.py`, `centre.csv` | which turns a point or a segment lies on, the centre line of the scroll it uses for the winding number |
 | `get_wraps.py`, `compare_wraps.py` | the comparison above |
@@ -162,6 +169,7 @@ Straight interpolation between the nodes stays within 0.6 voxels of the full mes
 
 ## Changes
 
+- **24 December 2026, evening.** Masks of the doubtful places for all 108 turns, also as a switch on the page. The meshes are unchanged.
 - **24 December 2026.** On turn 1, turn 87 and turns 89 to 108 the pictures, the ink maps and the strip in the browser lay beside
   their meshes, by 1 mm to 2 cm, so a click there gave the wrong place in the scan. The meshes were right and are unchanged. If you
   took a picture or an ink map of one of these turns before, please take it again. Every picture has now been compared with the
