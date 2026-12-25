@@ -104,4 +104,4 @@ if __name__ == '__main__':
         e['by'] = {int(u[j]): round(int(c[j]) / len(x) * inside, 1) for j in np.argsort(-c)[:4]}
     r['total'] = dict(turns_cm2=round(sum(v['cm2'] for v in r['cover'].values()), 1), turns_in_planes_cm2=round(sum(v['in_planes'] for v in r['cover'].values()), 1), wraps_cm2=round(sum(area(f, um) for f in B), 1), covered_cm2=round(sum(v['covered'] for v in r['cover'].values()), 1))
     Path(a.out).expanduser().write_text(json.dumps(r, indent=1))
-    print(r['total'])
+    print(len(A), 'turns,', len(B), 'wraps,', r['total'])
