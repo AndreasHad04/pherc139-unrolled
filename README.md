@@ -28,8 +28,8 @@ https://github.com/user-attachments/assets/630415f4-aad7-48d4-8c47-1ac0206b20dc
 ## Why
 
 PHerc. 139 is a carbonised scroll that is still rolled up. A voluta is one turn of a rolled papyrus. Sheets are usually traced by hand
-or from a hand set seed, piece by piece. I wanted to know what happens when a computer counts all sheets of the whole scroll at once, without a traced wrap,
-a seed or a point set by hand, and where that breaks.
+or from a hand set seed, piece by piece. I wanted to know what happens when a computer counts all sheets of the whole scroll at once, without a traced wrap
+or a seed, and where that breaks. The only thing set by hand is the centre line of the scroll, a file of the Vesuvius Challenge.
 
 ## What I tried
 
@@ -49,8 +49,8 @@ a seed or a point set by hand, and where that breaks.
    papyrus that has a turn within 75 um went from 86.2 to 85.0 %.
 6. **Ink.** The public Studio model reads the layers around every turn in the new reconstruction of the scan (20261223220525).
 
-What goes in besides the scan: the winding model, the ink model and the centre line of the scroll that the Vesuvius Challenge
-publishes. The code follows under MIT in January.
+What goes in besides the scan: the winding model, the ink model and the centre line of the scroll, set by hand, that the
+Vesuvius Challenge publishes. The code follows under MIT in January.
 
 ## What came out
 
@@ -120,21 +120,22 @@ Two neighbours of these should lie one turn apart. I looked up every point of th
 
 These windings are wrong in places themselves, and they only cover the turns 38 to 50.
 
-**Places by lot, gone through one by one.** The seed was written down first, then 20 windows of 5 x 5 mm across the scroll were drawn by lot over all turns and
-heights. In each window every line was followed enlarged, about 40 of them, and the list was closed before the marks of the set were opened. The last two rows are
-measured by a program in the same windows: where does a line stay 19 um or more away from all papyrus for 0.3 mm or more?
+**Places by lot, gone through one by one, twice.** The seed was written down first, then 20 windows of 5 x 5 mm across the scroll were drawn by lot over all turns and
+heights. In each window every line was followed enlarged, about 40 of them, and the list was closed before the marks of the set were opened. Then every
+line was pulled straight and gone through again without the first list, and where the two lists differ I looked a third time. The last two rows are measured by a program in the same windows: where does a line stay 19 um or more away from all papyrus for 0.3 mm or more?
 
 | the same 20 windows | before the cut | after the cut |
 |---|---|---|
 | line followed | 320 cm | 313 cm |
-| jumps onto a neighbouring sheet | 45 | 31 |
-| jumps without a mark | 8 | 4 |
+| jumps onto a neighbouring sheet | 36 | 24 |
+| folds cut short | 7 | 4 |
+| both kinds without a mark | 8 | 5 |
 | runs off the papyrus, measured | 188 | 160 |
 | line in these runs | 9.2 cm | 7.5 cm |
 
-So a jump is left about every 10 cm. At 70 more places the papyrus is pressed so hard that no border between the sheets can be seen, those are not counted.
-Some will have been missed: in the piece of the picture above a second look found two slow jumps and three runs off the papyrus that the first had passed over.
-Somebody else may count a few more or less.
+So there is a jump or a fold cut short about every 11 cm. At 70 more places the papyrus is pressed so hard that no border between the sheets can be seen, those are not counted.
+One look does not find them all: the first had 38 of the 43 before the cut, the second 29, and 24 are in both lists. If each look misses by chance, that makes about
+46 before the cut and 30 after it. `by_lot.csv` has every place with its coordinates in the scan. Somebody else may count a few more or less.
 
 **My own tests.** They are quick and they are mine, so read them with care:
 
@@ -192,11 +193,12 @@ whole scroll, [turncount](https://github.com/YKZidan/turncount) by Youssef Zidan
 |---|---|
 | `turns/PHerc0139_t001` to `t118` | one tifxyz a turn, a node every 16 voxels, coordinates in the 9.362 um volume 20250728140407, and `mark.tif` (1 read, 2 over a hole, 3 stretched, 4 number in doubt) |
 | `second_layers/` | 209 smaller pieces (478 cm2) where a second layer carries the number of a turn |
-| `pictures/`, `ink/` | every turn and second layer with the ink over the papyrus, and the ink alone, 37 um a pixel. Row r, column c of the mesh is pixel (4c, 4r) |
+| `pictures/`, `ink/` | every turn and second layer with the ink over the papyrus, and the ink alone, 37 um a pixel. Row r, column c of the mesh is pixel (4c, 4r). Where the torn edges of two turns overlap on the strip (0.6 % of the surface) the picture of the odd turn shows the even one |
 | `doubtful/`, `doubtful.csv` | the marks as pictures on the grid of the mesh (0 nothing, 90 found on papyrus, 150 over a hole, 200 stretched, 255 the number is in doubt) and their share for every sheet |
 | `turns.csv` | area, height, old number, published wraps and what the winding model says about every turn |
 | `published_wraps.csv` | the 37 published wraps: turns, winding numbers from and to, distance to the turn, sheets and gap to the next wrap |
 | `locate.py`, `centre.csv` | which turns a point or a segment lies on, the centre line of the scroll it uses for the winding number |
+| `by_lot.csv` | the 43 jumps and cut folds in the 20 windows drawn by lot: place in the scan, which look found it, whether it is still in this version and whether a mark stands there |
 | `get_wraps.py`, `compare_wraps.py` | fetch the published wraps and measure them and the turns on one grid |
 | [releases](https://github.com/AndreasHad04/pherc139-unrolled/releases) | the meshes as zip files (turns, second layers, and all of them moved onto the new reconstruction 20261223220525), the film in 4K |
 | `figures/` | the pictures of this page. `sheet_before_w047.jpg`, `w046_changes_sheet.jpg` and `w047_changes_sheet.jpg` are from version 1.0 and carry its numbers, there a turn has two more now |
@@ -330,6 +332,8 @@ whole scroll, [turncount](https://github.com/YKZidan/turncount) by Youssef Zidan
 
 ## Changes
 
+- **26 December 2026.** The 20 windows drawn by lot were gone through a second time. The table has what both looks found together, 43 places before the cut and 28 after it, where it
+  said 45 and 31. `by_lot.csv` is new, and the text names the centre line as the one thing set by hand. The meshes are the same.
 - **25 December 2026, version 1.1.** All sheets counted again, 118 turns in place of 108, new turn numbers, jumps cut out, bridges over holes with marks, ink
   read again on every turn in the new reconstruction, new masks of the doubtful places. Version 1.0 stays in the [releases](https://github.com/AndreasHad04/pherc139-unrolled/releases).
 - **24 December 2026.** Masks of the doubtful places, pictures and ink maps of 22 turns put back on their meshes.

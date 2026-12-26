@@ -1,0 +1,44 @@
+window,turn,kind,z,y,x,found_by_look,in_this_version,marked
+0,t088,jump,8865,4104,1526,both,yes,yes
+1,t089,jump,10003,2730,5590,both,cut out,
+2,t107,fold cut short,13392,1663,4382,both,yes,yes
+2,t108,jump,13392,1764,4410,both,yes,yes
+2,t109,jump,13392,1764,4423,2,yes,yes
+2,t110,jump,13392,1602,4425,2,yes,no
+2,t111,jump,13392,1597,4437,2,yes,yes
+3,t012,jump,7037,4236,3233,both,yes,yes
+5,t064,jump,2382,2115,4189,both,yes,no
+6,t049,fold cut short,9109,2248,4185,both,yes,no
+6,t050,fold cut short,9109,2234,4228,both,cut out,
+6,t052,fold cut short,9109,2287,4278,2,cut out,
+6,t053,fold cut short,9109,2328,4327,both,cut out,
+6,t074,jump,9109,1916,4272,both,cut out,
+7,t098,jump,17480,3922,2211,both,cut out,
+7,t100,jump,17480,3743,1883,both,yes,yes
+7,t101,jump,17480,3869,1971,both,yes,yes
+7,t102,jump,17480,3946,2145,both,yes,yes
+7,t109,jump,17480,4024,2123,both,yes,yes
+8,t042,fold cut short,10278,4237,3136,both,yes,no
+12,t090,jump,9055,4403,4479,both,yes,yes
+12,t092,fold cut short,9055,4089,4667,both,yes,yes
+12,t094,jump,9055,4070,4743,both,yes,no
+17,t089,jump,13376,2464,2114,both,yes,yes
+17,t098,jump,13376,2240,2172,both,yes,yes
+19,t048,jump,17852,3098,1462,both,cut out,
+19,t049,jump,17852,3137,1440,both,cut out,
+19,t055,jump,17852,3008,1231,both,cut out,
+19,t061,jump,17852,3264,1339,2,yes,yes
+3,t013,jump,7037,4265,3238,1,yes,yes
+4,t068,jump,13119,1975,3521,1,cut out,
+6,t051,jump,9109,2279,4247,1,cut out,
+7,t080,jump,17480,3640,2234,1,yes,yes
+9,t071,jump,3798,1759,3952,1,yes,yes
+9,t096,jump,3798,1584,4164,1,cut out,
+12,t091,jump,9055,4344,4547,1,yes,yes
+14,t072,jump,17492,2445,4003,1,yes,yes
+14,t088,jump,17492,2274,3719,1,yes,yes
+14,t078,jump,17492,2360,3841,1,yes,yes
+15,t003,jump,15778,3403,3350,1,cut out,
+17,t090,jump,13376,2415,2173,1,cut out,
+17,t090,jump,13376,2394,2210,1,cut out,
+18,t068,jump,18106,3399,2298,1,yes,yes
