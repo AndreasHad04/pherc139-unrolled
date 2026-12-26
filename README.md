@@ -198,7 +198,7 @@ whole scroll, [turncount](https://github.com/YKZidan/turncount) by Youssef Zidan
 | `turns.csv` | area, height, old number, published wraps and what the winding model says about every turn |
 | `published_wraps.csv` | the 37 published wraps: turns, winding numbers from and to, distance to the turn, sheets and gap to the next wrap |
 | `locate.py`, `centre.csv` | which turns a point or a segment lies on, the centre line of the scroll it uses for the winding number |
-| `by_lot.csv` | the 43 jumps and cut folds in the 20 windows drawn by lot: place in the scan, which look found it, whether it is still in this version and whether a mark stands there |
+| `by_lot.csv` | the 43 jumps and cut folds in the 20 windows drawn by lot: place in the scan, which look found it, whether it is still in this version and whether a mark stands within 0.15 mm of it |
 | `get_wraps.py`, `compare_wraps.py` | fetch the published wraps and measure them and the turns on one grid |
 | [releases](https://github.com/AndreasHad04/pherc139-unrolled/releases) | the meshes as zip files (turns, second layers, and all of them moved onto the new reconstruction 20261223220525), the film in 4K |
 | `figures/` | the pictures of this page. `sheet_before_w047.jpg`, `w046_changes_sheet.jpg` and `w047_changes_sheet.jpg` are from version 1.0 and carry its numbers, there a turn has two more now |
