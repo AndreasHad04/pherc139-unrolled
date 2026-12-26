@@ -69,8 +69,12 @@ right of the centre, on the plane in the middle of the scroll.*
 - **Beside the core.** In this plane the turns 24 to 28 zigzag through air where a turn begins and ends, right of the core. It is marked as stretched.
 - **What is missing.** 15 % of the papyrus is on none of the turns, 11 % not on the second layers either (measured on 12 planes,
   papyrus is every voxel above the Otsu level of the scan). The first three turns are small pieces.
-- **A few numbers too many.** The outermost place has number 118, a count by hand says 111 windings. Version 1.0 had
-  too few (108). So on the way out some sheets are split in two, and I do not know where.
+- **How many turns.** The outermost place has number 118, version 1.0 had 108. This page used to say that a count by hand gives 111 windings.
+  That was wrong, I know of no count by hand. 111 is the upper end of what a program counted along rays in the notes of
+  [spiral-fit-repair](https://github.com/TAUIL-Abd-Elilah/spiral-fit-repair/blob/main/docs/inputs.md), and these notes say that such a count is often too low.
+  So I looked for numbers of mine that are no turns. No number is left out over half of the height, as a glued joint counted as a turn would be, and
+  the team's wraps w023 to w059 lie on turns with their own numbers, at most one apart. On 113 lines traced by hand that run round the scroll,
+  182 rounds in all, the number grows by 0.10 ± 0.07 too much a round, so a few numbers too many are still possible.
 - **A place I cannot decide.** Around z y x 3120 3380 1852 a pack of turns may slip by one sheet. The winding model sees no slip
   there, so it may slip itself. cosmic-glitch cut [sections of it](https://github.com/cosmic-glitch/pherc139-sections). Look there before
   you build on turns 39 to 47 at that height.
@@ -161,7 +165,7 @@ lowest 0.302, none fits better anywhere else.
   the turns from 33 outwards have new numbers now.
 - **Letting the solver run longer.** The fibres looked about as good and the scroll grew: 123 turns with 59.4 % of all fibre length within a quarter winding, 130 turns with 57.6 %,
   against 115 with 59.2 % in the count that was kept (all before the sheets were cut). A number without a sheet cost nothing there, so the solver invented turns.
-  The fibres alone do not see that, the hand count of 111 does.
+  The fibres alone do not see that.
 - **Judging it by the winding model.** The model that made the count finds few of its own mistakes. The circles above were found by going
   through the lines one by one, and the cuts ask the scan alone.
 
