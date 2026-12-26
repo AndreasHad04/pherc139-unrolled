@@ -183,6 +183,9 @@ lowest 0.302, none fits better anywhere else.
 [ten windings](https://huggingface.co/datasets/connaaa/PHerc0139-windings-40-49-layerslip) are the published w040 to w049 with their switches undone, so if you work on those, take these ten. Version 1.0 and `locate.py` served
 as an outside check there: by these turn numbers 64 % of the area lay on its own sheet before and 95 % does after. Thank you for putting them to use.
 
+[OneSheet](https://github.com/praysimanjuntak/onesheet) by lazyyboyyy cuts traced surfaces into pieces that stay on one sheet. Its cuts of the 37 published windings are judged by the turn numbers of version 1.1, without the
+places where I doubt the number ([how, and what came out](https://github.com/praysimanjuntak/onesheet/blob/main/docs/unwrapping.md)).
+
 The 37 wraps w023 to w059 of the Vesuvius Challenge (the [table at the end](#every-turn) says which lies on which turn), [sheetwalk](https://github.com/musicowololo-source/sheetwalk) by musicowololo-source with the
 whole scroll, [turncount](https://github.com/YKZidan/turncount) by Youssef Zidan, and the
 [ink of the sheet before w047](https://github.com/rotem4997/pherc0139-missing-sheet-ink) by rotem4997.
