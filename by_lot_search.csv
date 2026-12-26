@@ -1,0 +1,16 @@
+window,turn,z,y,x,look_3,look_4
+0,t084,8865,4109,1605,nothing,fold cut short
+1,t081,10003,2605,5399,nothing,nothing
+1,t099,10003,2460,5651,"through air, same sheet",nothing
+8,t054,10278,4386,2742,"through air, same sheet","through air, same sheet"
+8,t055,10278,4394,2748,"through air, same sheet","through air, same sheet"
+8,t055,10278,4532,3125,"through air, same sheet",jump
+10,t070,5031,2564,2053,nothing,fold cut short
+14,t068,17492,2472,3850,nothing,nothing
+14,t087,17492,2298,3909,"through air, same sheet",nothing
+15,t038,15778,3715,2963,nothing,jump
+16,t032,4665,4049,2076,jump,jump
+17,t089,13376,2274,2344,nothing,nothing
+17,t095,13376,2454,2021,nothing,jump
+18,t109,18106,3873,1950,nothing,fold cut short
+19,t074,17852,3359,1307,jump,jump

@@ -1,7 +1,7 @@
 # VOLUTA PHerc. 139, version 1.1: an automatic unrolling, 118 turns with ink, first pass
 
 **This is a first automatic pass, not a finished scroll.** 15 % of the papyrus is on none of the turns (11 % when the second layers
-count too). In places a turn jumps onto the neighbouring sheet, 8 % of the surface runs over holes where no sheet was
+count too). A turn jumps onto the neighbouring sheet or cuts a fold short about once on every 6 cm of line, 8 % of the surface runs over holes where no sheet was
 found, 2 % is stretched, and on 10 % the number of the turn is in doubt. The last three are marked, node by node.
 Look at the spot in the scan before you build on it.
 
@@ -133,9 +133,11 @@ line was pulled straight and gone through again without the first list, and wher
 | runs off the papyrus, measured | 188 | 160 |
 | line in these runs | 9.2 cm | 7.5 cm |
 
-So there is a jump or a fold cut short about every 11 cm. At 70 more places the papyrus is pressed so hard that no border between the sheets can be seen, those are not counted.
+So the list has a jump or a fold cut short about every 11 cm. At 70 more places the papyrus is pressed so hard that no border between the sheets can be seen, those are not counted.
 One look does not find them all: the first had 38 of the 43 before the cut, the second 29, and 24 are in both lists. If each look misses by chance, that makes about
-46 before the cut and 30 after it. `by_lot.csv` has every place with its coordinates in the scan. Somebody else may count a few more or less.
+46 before the cut and 30 after it, and this is what stood here at first. The 30 are probably too low.
+On 26 December two programs that do not know the list searched the same lines, one by the scan and the winding model, one by the direction of the fibres. At 15 places both pointed at something that no look had marked. I mixed these 15 with 36 others and went through all of them twice more without names. At 2 of the 15 both looks saw a jump, at 6 more one of them saw a jump or a cut fold. Of 20 places drawn by lot none was a jump or a cut fold for either look. The two programs together had found only 5 of the 28 on the list, so most of what they do not find is missing on the list as well. That makes about 55 jumps and cut folds on the 313 cm, one every 6 cm or so. The margin is wide (30 to 110), because only 5 places were found both ways. `by_lot_search.csv` has the 15 places with both answers.
+`by_lot.csv` has every place on the list with its coordinates in the scan. Somebody else may count a few more or less.
 
 **My own tests.** They are quick and they are mine, so read them with care:
 
@@ -202,6 +204,7 @@ whole scroll, [turncount](https://github.com/YKZidan/turncount) by Youssef Zidan
 | `published_wraps.csv` | the 37 published wraps: turns, winding numbers from and to, distance to the turn, sheets and gap to the next wrap |
 | `locate.py`, `centre.csv` | which turns a point or a segment lies on, the centre line of the scroll it uses for the winding number |
 | `by_lot.csv` | the 43 jumps and cut folds in the 20 windows drawn by lot: place in the scan, which look found it, whether it is still in this version and whether a mark stands within 0.15 mm of it |
+| `by_lot_search.csv` | the 15 places of the later search in the same windows: window, turn, place in the scan 20250728140407, what each of the two looks saw |
 | `get_wraps.py`, `compare_wraps.py` | fetch the published wraps and measure them and the turns on one grid |
 | [releases](https://github.com/AndreasHad04/pherc139-unrolled/releases) | the meshes as zip files (turns, second layers, and all of them moved onto the new reconstruction 20261223220525), the film in 4K |
 | `figures/` | the pictures of this page. `sheet_before_w047.jpg`, `w046_changes_sheet.jpg` and `w047_changes_sheet.jpg` are from version 1.0 and carry its numbers, there a turn has two more now |
@@ -335,6 +338,7 @@ whole scroll, [turncount](https://github.com/YKZidan/turncount) by Youssef Zidan
 
 ## Changes
 
+- **26 December 2026, a third search.** Two programs searched the same 20 windows. I expect about 55 jumps and cut folds there now, not 30. `by_lot_search.csv` is new. The meshes are the same.
 - **26 December 2026.** The 20 windows drawn by lot were gone through a second time. The table has what both looks found together, 43 places before the cut and 28 after it, where it
   said 45 and 31. `by_lot.csv` is new, and the text names the centre line as the one thing set by hand. The meshes are the same.
 - **25 December 2026, version 1.1.** All sheets counted again, 118 turns in place of 108, new turn numbers, jumps cut out, bridges over holes with marks, ink
