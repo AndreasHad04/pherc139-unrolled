@@ -75,6 +75,9 @@ right of the centre, on the plane in the middle of the scroll.*
   So I looked for numbers of mine that are no turns. No number is left out over half of the height, as a glued joint counted as a turn would be, and
   the team's wraps w023 to w059 lie on turns with their own numbers, at most one apart. On 113 lines traced by hand that run round the scroll,
   182 rounds in all, the number grows by 0.10 ± 0.07 too much a round, so a few numbers too many are still possible.
+- **Where the numbers don't hold.** A fibre that the team traced by hand stays in one sheet, so its number has to stay the same from bottom to top.
+  I tested that with 917 of them. On turns 11 to 70 it does. On turns 91 to 118 the numbers are one or two too low above plane 16,500, on turns 1 to 10
+  about two too low above plane 18,000. On turns 71 to 90 about one fibre in three is one too high below plane 9,000. The next version mends it.
 - **A place I cannot decide.** Around z y x 3120 3380 1852 a pack of turns may slip by one sheet. The winding model sees no slip
   there, so it may slip itself. cosmic-glitch cut [sections of it](https://github.com/cosmic-glitch/pherc139-sections). Look there before
   you build on turns 39 to 47 at that height.
