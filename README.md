@@ -1,6 +1,6 @@
-# VOLUTA PHerc. 139, version 1.1: an automatic unrolling, 118 turns with ink, first pass
+# VOLUTA PHerc. 139, version 1.1: 118 turns with ink, first pass
 
-**This is a first automatic pass, not a finished scroll.** 15 % of the papyrus is on none of the turns (11 % when the second layers
+**This is a first pass, not a finished scroll.** 15 % of the papyrus is on none of the turns (11 % when the second layers
 count too). A turn jumps onto the neighbouring sheet or cuts a fold short about once on every 6 cm of line, 8 % of the surface runs over holes where no sheet was
 found, 2 % is stretched, and on 10 % the number of the turn is in doubt. The last three are marked, node by node.
 Look at the spot in the scan before you build on it.
@@ -129,7 +129,7 @@ These windings are wrong in places themselves, and they only cover the turns 38 
 
 **Places by lot, gone through one by one, twice.** The seed was written down first, then 20 windows of 5 x 5 mm across the scroll were drawn by lot over all turns and
 heights. In each window every line was followed enlarged, about 40 of them, and the list was closed before the marks of the set were opened. Then every
-line was pulled straight and gone through again without the first list, and where the two lists differ I looked a third time. The last two rows are measured by a program in the same windows: where does a line stay 19 um or more away from all papyrus for 0.3 mm or more?
+line was pulled straight and gone through again without the first list, and where the two lists differ the places were looked at a third time. The last two rows are measured by a program in the same windows: where does a line stay 19 um or more away from all papyrus for 0.3 mm or more?
 
 | the same 20 windows | before the cut | after the cut |
 |---|---|---|
@@ -184,7 +184,6 @@ lowest 0.302, none fits better anywhere else.
   Over all 37 published wraps a node lies 22 um (median) from the turn it is on, and 84 % of the nodes are safe (their turn within 45 um, the next one at least
   twice as far), from 76 % in w035 to 94 % in w023.
 - **Compare with the published wraps.** `python get_wraps.py wraps`, then `python compare_wraps.py turns wraps out.json` (needs numpy, scipy, tifffile and opencv-python).
-- **Tell me where it jumps.** Open an issue with the place, or ask for a turn as a finer mesh or a flattened surface volume.
 
 ## Other sets of this scroll
 
