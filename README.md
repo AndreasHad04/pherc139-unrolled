@@ -30,7 +30,7 @@ Each turn is a folder in `turns/`, as tifxyz for VC3D on the scan volume 2025072
 - **Against fibres the team traced by hand.** Only 51 to 54% of their length stays within a quarter of a turn. On turns 91 to 118 the numbers are one or two too low above plane 16,500, on turns 1 to 10 about two above plane 18,000.
 - **The columns.** From column 80 on the left edges hold: 11 checked again among false ones, all right. Before it the papyrus is too broken. There 62 of the 79 edges are a guess and the count rests on their even distance.
 - **The joints.** On 30 of 51 joints with enough writing the lines go on within half a millimetre, by chance it would be 6.
-- **The ink** is what the models see and no reading. Read from the back, a written piece of turn 35 comes out 0.6% dark instead of 6.1%. Near the core it's 1.6% against 2.0%, so single marks there mean nothing. 33 fields (87 cm²) are dark all over (`ink_dark_fields.csv`).
+- **The ink** comes from three models, and they also mark some fibres and cracks. Read from the back, a written piece of turn 35 comes out 0.6% dark instead of 6.1%. Near the core it's 1.6% against 2.0%, so single marks there mean nothing. 33 fields (87 cm²) are dark all over (`ink_dark_fields.csv`).
 
 ![Strip](figures/strip.jpg)
 *The whole strip, outermost turn top left, core bottom right. Colours mark doubtful places.*

@@ -10,14 +10,14 @@ Look at the spot in the scan before you build on it.
 **The sheets lie in the old scan volume 20250728140407 (9.362 um).** On the new reconstruction 20261223220525 they do not fit: there 26 % of
 their area lies more than one sheet beside its place, 4.7 % more than two. If you work on the new volume, move them first with
 [HARMOS](https://github.com/AndreasHad04/vctomo-align), transform `PHerc0139`, or
-take `PHerc0139_on_20261223220525.zip` of the [release](https://github.com/AndreasHad04/pherc139-unrolled/releases), where every mesh is moved already. In 10 windows drawn by lot the moved
+take `PHerc0139_on_20261223220525.zip` of the [release](https://github.com/AndreasHad04/pherc139-unrolled/releases), where every mesh is moved already. In 10 windows drawn at random the moved
 turns lie on the same strands as before.
 
 [![The unrolled strip of PHerc. 139 with ink, doubtful places in colour](figures/strip.jpg)](https://andreashad04.github.io/pherc139/)
 
 *The whole strip in 7 rows, from the outermost turn (top left) to the core (bottom right), with the numbers of the turns. In colour what this set doubts itself: violet lies over a hole, yellow is stretched, orange is where the number is in doubt. A place without colour can be wrong too. The dark strokes are the output of the ink models. Dark patches with borders that no writing has (turns 22 to 25, the top of turn 32, the lower part of turn 37) are places where the surface or the reading is off.*
 
-In the browser, nothing to install: [column after column](https://andreashad04.github.io/pherc139/columns/) and [the whole strip](https://andreashad04.github.io/pherc139/).
+In the browser: [column after column](https://andreashad04.github.io/pherc139/columns/) and [the whole strip](https://andreashad04.github.io/pherc139/).
 
 https://github.com/user-attachments/assets/630415f4-aad7-48d4-8c47-1ac0206b20dc
 
@@ -79,7 +79,7 @@ right of the centre, on the plane in the middle of the scroll.*
   you build on turns 39 to 47 at that height.
 - **Columns.** Of 127 columns 50 are nearly whole (88 % of the page or more has papyrus), 67 are parts and 10 are nearly gone (under a quarter). Columns 80 to 126 are 47 nearly whole ones in a row, 3.4 m. Turn 118 is only shreds and stands before the first column. At columns 76 to 79 the turns don't fit together: the lines begin some 3 cm later than they should, so page 76 is 3 cm too wide and page 79 2.5 cm too narrow. I don't know yet which of the turns 63 to 67 is at fault. `columns.csv` has every column with its share.
 - **Joints.** I took the mean ink 1 to 6 mm left and right of every joint, line by line, and moved the two sides against each other by up to 6 mm. 51 joints have enough writing on both sides. On 30 of them the best fit lies within half a millimetre of where I put them, by chance it would be 6. The two sides agree with r = 0.12, inside a turn, where nothing was joined, with 0.25, moved by half a line with 0.0.
-- **Ink.** It is what the models see and no reading. They also mark some fibres and cracks. To see how much, I read two places from the back too, with the layers in reverse, where no writing can stand. On a written piece of turn 35 (39 cm2) 6.1 % of the clear picture is dark from the right side and 0.6 % from the back (dark means over two thirds of the scale). On turn 11 near the core, where little writing is left, it is 2.0 % and 1.6 %. So near the core a single dark mark means nothing, rows do. 33 fields with 87 cm2 are dark all over, hardly a letter stands out there (`ink_dark_fields.csv`). Labelled pieces of this scroll were part of the training of two of the three models, so they do better here than on a scroll they never saw.
+- **Ink.** It comes from three models, and they also mark some fibres and cracks. To see how much, I read two places from the back too, with the layers in reverse, where no writing can stand. On a written piece of turn 35 (39 cm2) 6.1 % of the clear picture is dark from the right side and 0.6 % from the back (dark means over two thirds of the scale). On turn 11 near the core, where little writing is left, it is 2.0 % and 1.6 %. So near the core a single dark mark means nothing, rows do. 33 fields with 87 cm2 are dark all over, hardly a letter stands out there (`ink_dark_fields.csv`). Labelled pieces of this scroll were part of the training of two of the three models, so they do better here than on a scroll they never saw.
 
 ![Turn 35, the same place from the front and from the back](figures/front_and_back.jpg)
 *A piece of turn 35, ink of the three models. Left from the front, right the same place from the back.*
@@ -126,7 +126,7 @@ Two neighbours of these should lie one turn apart. I looked up every point of th
 
 These windings are wrong in places themselves, and they only cover the turns 38 to 50.
 
-**Places by lot, gone through one by one, twice.** The seed was written down first, then 20 windows of 5 x 5 mm across the scroll were drawn by lot over all turns and
+**Random places, gone through one by one, twice.** The seed was written down first, then 20 windows of 5 x 5 mm across the scroll were drawn at random over all turns and
 heights. In each window every line was followed enlarged, about 40 of them, and the list was closed before the marks of the set were opened. Then every
 line was pulled straight and gone through again without the first list, and where the two lists differ the places were looked at a third time. The last two rows are measured in the same windows: where does a line stay 19 um or more away from all papyrus for 0.3 mm or more?
 
@@ -142,7 +142,7 @@ line was pulled straight and gone through again without the first list, and wher
 So the list has a jump or a fold cut short about every 11 cm. At 70 more places the papyrus is pressed so hard that no border between the sheets can be seen, those are not counted.
 One look does not find them all: the first had 38 of the 43 before the cut, the second 29, and 24 are in both lists. If each look misses by chance, that makes about
 46 before the cut and 30 after it, and this is what stood here at first. The 30 are probably too low.
-On 26 December two programs that do not know the list searched the same lines, one by the scan and the winding model, one by the direction of the fibres. At 15 places both pointed at something that no look had marked. I mixed these 15 with 36 others and went through all of them twice more without names. At 2 of the 15 both looks saw a jump, at 6 more one of them saw a jump or a cut fold. Of 20 places drawn by lot none was a jump or a cut fold for either look. The two programs together had found only 5 of the 28 on the list, so most of what they do not find is missing on the list as well. That makes about 55 jumps and cut folds on the 313 cm, one every 6 cm or so. The margin is wide (30 to 110), because only 5 places were found both ways. `by_lot_search.csv` has the 15 places with both answers.
+On 26 December two programs that do not know the list searched the same lines, one by the scan and the winding model, one by the direction of the fibres. At 15 places both pointed at something that no look had marked. I mixed these 15 with 36 others and went through all of them twice more without names. At 2 of the 15 both looks saw a jump, at 6 more one of them saw a jump or a cut fold. Of 20 places drawn at random none was a jump or a cut fold for either look. The two programs together had found only 5 of the 28 on the list, so most of what they do not find is missing on the list as well. That makes about 55 jumps and cut folds on the 313 cm, one every 6 cm or so. The margin is wide (30 to 110), because only 5 places were found both ways. `by_lot_search.csv` has the 15 places with both answers.
 `by_lot.csv` has every place on the list with its coordinates in the scan. Somebody else may count a few more or less.
 
 **My own tests.** They are quick and they are mine, so read them with care:
@@ -211,7 +211,7 @@ whole scroll, [turncount](https://github.com/YKZidan/turncount) by Youssef Zidan
 | `turns.csv` | area, height, old number, published wraps and what the winding model says about every turn |
 | `published_wraps.csv` | the 37 published wraps: turns, winding numbers from and to, distance to the turn, sheets and gap to the next wrap |
 | `locate.py`, `centre.csv` | which turns a point or a segment lies on, the centre line of the scroll it uses for the winding number |
-| `by_lot.csv` | the 43 jumps and cut folds in the 20 windows drawn by lot: place in the scan, which look found it, whether it is still in this version and whether a mark stands within 0.15 mm of it |
+| `by_lot.csv` | the 43 jumps and cut folds in the 20 windows drawn at random: place in the scan, which look found it, whether it is still in this version and whether a mark stands within 0.15 mm of it |
 | `by_lot_search.csv` | the 15 places of the later search in the same windows: window, turn, place in the scan 20250728140407, what each of the two looks saw |
 | `get_wraps.py`, `compare_wraps.py` | fetch the published wraps and measure them and the turns on one grid |
 | [releases](https://github.com/AndreasHad04/pherc139-unrolled/releases) | the meshes as zip files (turns, second layers, and all of them moved onto the new reconstruction 20261223220525), the 127 columns as pages, the film in 4K. The ink of every turn at 9.4 um a pixel follows in January 2027 |
@@ -348,7 +348,7 @@ whole scroll, [turncount](https://github.com/YKZidan/turncount) by Youssef Zidan
 
 - **29 December 2026, version 1.2.** New ink on every turn and second layer (three models, one of them on the 2.4 um scan), a strip without wedges, the columns as pages, `columns.csv` and `ink_dark_fields.csv`. The README got short, its long text stands here. Meshes, turn numbers and marks are the same.
 - **26 December 2026, a third search.** Two programs searched the same 20 windows. I expect about 55 jumps and cut folds there now, not 30. `by_lot_search.csv` is new. The meshes are the same.
-- **26 December 2026.** The 20 windows drawn by lot were gone through a second time. The table has what both looks found together, 43 places before the cut and 28 after it, where it
+- **26 December 2026.** The 20 windows drawn at random were gone through a second time. The table has what both looks found together, 43 places before the cut and 28 after it, where it
   said 45 and 31. `by_lot.csv` is new, and the text names the centre line as the one thing set by hand. The meshes are the same.
 - **25 December 2026, version 1.1.** All sheets counted again, 118 turns in place of 108, new turn numbers, jumps cut out, bridges over holes with marks, ink
   read again on every turn in the new reconstruction, new masks of the doubtful places. Version 1.0 stays in the [releases](https://github.com/AndreasHad04/pherc139-unrolled/releases).
