@@ -7,7 +7,7 @@
 
 I unrolled the closed scroll PHerc. 139 into 118 turns with 11,853 cm² from its public X-ray scans. Side by side they make a strip of 9.4 m. The writing stands in columns about 7.3 cm apart, I count 127 from the outside in. 50 are nearly whole, 67 are parts and 10 are nearly gone. The best piece is the end: 47 columns in a row (80 to 126, 3.4 m) with nearly the whole height.
 
-It's not finished. 15% of the papyrus is on none of my turns. About once on every 6 cm of line a turn jumps to the next sheet or cuts a fold short, and on 10% of the surface its number may be wrong.
+15% of the papyrus is on none of my turns. About once on every 6 cm of line a turn jumps to the next sheet or cuts a fold short, and on 10% of the surface its number may be wrong.
 
 ## New in 1.2
 
