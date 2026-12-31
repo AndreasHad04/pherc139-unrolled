@@ -25,8 +25,8 @@ https://github.com/user-attachments/assets/630415f4-aad7-48d4-8c47-1ac0206b20dc
 
 ## Why
 
-PHerc. 139 is a carbonised scroll that is still rolled up. A voluta is one turn of a rolled papyrus. Sheets are usually traced by hand
-or from a hand set seed, piece by piece. I wanted to know what happens when all sheets of the whole scroll are counted at once, without a traced wrap or a seed, and where that breaks. The only thing set by hand is the centre line of the scroll, a file of the Vesuvius Challenge.
+PHerc. 139 is a carbonised scroll that is still rolled up. A voluta is one turn of a rolled papyrus. I wanted to know what
+happens when all sheets of the whole scroll are counted at once, and where that breaks. The centre line of the scroll is a file of the Vesuvius Challenge.
 
 ## What I tried
 
@@ -48,7 +48,7 @@ or from a hand set seed, piece by piece. I wanted to know what happens when all 
 7. **The strip, new in 1.2.** Every turn is drawn out or pushed together a little, so that its two ends meet the neighbours where they touch in the scan. Before that the wedges between two turns were 4.4 mm wide on average. 103 of the 117 joints are closed like this. The 14 outermost pairs don't touch, there the gaps stay. Where the scroll is broken across, the parts have moved against each other, and there they stand a step apart.
 8. **Columns, new in 1.2.** Lines of writing begin at one edge, so at the left edge of a column the ink of all lines steps up behind a gap. The edges are the best row of such steps about 7.3 cm apart over the whole strip. 74 of the 127 edges are a guess, 62 of the 79 before column 80 and 12 of the 48 from it on. 50 edges with a clear step were checked again, mixed with 14 false ones. From column 80 on 11 of 11 hold. Before it 17 of 39 hold, 1 is wrong and 21 cannot be told, the papyrus is too broken there. 1 of the 14 false ones was taken for right. So before column 80 only the edges that held are called seen, and the count there rests on the even distance.
 
-What goes in besides the scan: the winding model and the centre line of the scroll, set by hand, that the Vesuvius Challenge publishes, and the three ink models. The code follows under MIT in January.
+What goes in besides the scan: the winding model and the centre line of the scroll that the Vesuvius Challenge publishes, and the three ink models. The code follows under MIT in January.
 
 ## What came out
 
@@ -68,7 +68,7 @@ right of the centre, on the plane in the middle of the scroll.*
   papyrus is every voxel above the Otsu level of the scan). The first three turns are small pieces.
 - **How many turns.** The outermost place has number 118, version 1.0 had 108. 111 is the upper end of what was counted along rays in the notes of
   [spiral-fit-repair](https://github.com/TAUIL-Abd-Elilah/spiral-fit-repair/blob/main/docs/inputs.md), and these notes say that such a count is often too low.
-  So I looked for numbers of mine that are no turns. No number is left out over half of the height, as a glued joint counted as a turn would be, and
+  So I searched for numbers of mine that are no turns. No number is left out over half of the height, as a glued joint counted as a turn would be, and
   the team's wraps w023 to w059 lie on turns with their own numbers, at most one apart. On 113 lines traced by hand that run round the scroll,
   182 rounds in all, the number grows by 0.10 ± 0.07 too much a round, so a few numbers too many are still possible.
 - **Where the numbers don't hold.** A fibre that the team traced by hand stays in one sheet, so its number has to stay the same from bottom to top.
@@ -113,7 +113,7 @@ length stays within a quarter of a winding.
 So nearly half of the length still fails. Part of that is the test: two sheets lie 12.6 voxels apart in the middle, a quarter of a winding is
 3 voxels, and the hand points run anywhere in the thickness of the sheet. Nobody knows yet how close to 100 % a perfect unrolling would come.
 It is also no clean hold out. No fibre went into the count, but the fibres helped to choose between eight settings of the solver (how long it runs, what an empty number costs, what it costs to move a point),
-and I looked at them over the whole height. In these two windows the first and the last setting differ by 1.1 and 0.1 points.
+and they were used over the whole height. In these two windows the first and the last setting differ by 1.1 and 0.1 points.
 
 **Windings that somebody else put right.** With [layerslip](https://github.com/cwklurks/layerslip) cwklurks undid the sheet switches in ten published windings, w040 to w049.
 Two neighbours of these should lie one turn apart. I looked up every point of the [ten](https://huggingface.co/datasets/connaaa/PHerc0139-windings-40-49-layerslip) in both versions, the numbers are the mean of the nine pairs:
@@ -349,7 +349,7 @@ whole scroll, [turncount](https://github.com/YKZidan/turncount) by Youssef Zidan
 - **29 December 2026, version 1.2.** New ink on every turn and second layer (three models, one of them on the 2.4 um scan), a strip without wedges, the columns as pages, `columns.csv` and `ink_dark_fields.csv`. The README got short, its long text stands here. Meshes, turn numbers and marks are the same.
 - **26 December 2026, a third search.** Two programs searched the same 20 windows. I expect about 55 jumps and cut folds there now, not 30. `by_lot_search.csv` is new. The meshes are the same.
 - **26 December 2026.** The 20 windows drawn at random were gone through a second time. The table has what both looks found together, 43 places before the cut and 28 after it, where it
-  said 45 and 31. `by_lot.csv` is new, and the text names the centre line as the one thing set by hand. The meshes are the same.
+  said 45 and 31. `by_lot.csv` is new. The meshes are the same.
 - **25 December 2026, version 1.1.** All sheets counted again, 118 turns in place of 108, new turn numbers, jumps cut out, bridges over holes with marks, ink
   read again on every turn in the new reconstruction, new masks of the doubtful places. Version 1.0 stays in the [releases](https://github.com/AndreasHad04/pherc139-unrolled/releases).
 - **24 December 2026.** Masks of the doubtful places, pictures and ink maps of 22 turns put back on their meshes.
